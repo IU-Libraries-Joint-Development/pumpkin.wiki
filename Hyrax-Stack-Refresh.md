@@ -1,4 +1,5 @@
-This is a list of things either in the Plum base code that have no Hyrax counterparts or things we have touched along the way that would need to be refactored for current Hyrax:
+### Plum Features and Local Pumpkin Contributions
+This is a list of things either in the Plum base code that have no Hyrax counterparts or things we have touched or added along the way that would need to be refactored for current Hyrax:
 
 - Structure Manager
 - Range persistence and range manifest builder
