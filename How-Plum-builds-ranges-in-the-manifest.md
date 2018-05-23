@@ -1,0 +1,17 @@
+Generation of structure (ranges) in manifest begins with:
+* GET /concern/scanned_resources/:id/manifest =>  curation_concerns/scanned_resources#manifest
+
+The #manifest method in a registered curation concern (i.e. a ScannedResource) comes from:
+* CurationConcerns::Manifest
+* https://github.com/IU-Libraries-Joint-Development/pumpkin/blob/d0e720466e85ac0b89fd5497c51b089775ff326b/app/controllers/curation_concerns/curation_concerns_controller.rb#L4
+* https://github.com/IU-Libraries-Joint-Development/pumpkin/blob/master/app/controllers/concerns/curation_concerns/manifest.rb
+
+#manifest calls PolymorphicManifestBuilder
+* https://github.com/IU-Libraries-Joint-Development/pumpkin/blob/master/app/controllers/concerns/curation_concerns/manifest.rb#L41
+
+PolymorphicManifestBuilder invokes ManifestBuilder
+* https://github.com/IU-Libraries-Joint-Development/pumpkin/blob/d0e720466e85ac0b89fd5497c51b089775ff326b/app/controllers/concerns/curation_concerns/manifest.rb#L41
+
+ManifestBuilder is a service assembling manifest pieces together
+
+
