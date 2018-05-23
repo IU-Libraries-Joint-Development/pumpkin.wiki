@@ -12,6 +12,18 @@ The #manifest method in a registered curation concern (i.e. a ScannedResource) c
 PolymorphicManifestBuilder invokes ManifestBuilder
 * https://github.com/IU-Libraries-Joint-Development/pumpkin/blob/d0e720466e85ac0b89fd5497c51b089775ff326b/app/controllers/concerns/curation_concerns/manifest.rb#L41
 
-ManifestBuilder is a service assembling manifest pieces together
+ManifestBuilder is a service that assembles manifest pieces
+* https://github.com/IU-Libraries-Joint-Development/pumpkin/blob/master/app/services/manifest_builder.rb
+
+ManifestBuilder calls RangeBuilder using the resource's logical_order
+* https://github.com/IU-Libraries-Joint-Development/pumpkin/blob/master/app/services/manifest_builder.rb#L41
+
+RangeBuilder
+* https://github.com/IU-Libraries-Joint-Development/pumpkin/blob/master/app/services/range_builder.rb
+
+RangeBuilder uses the iiif-presentation gem (aka osullivan) to build out ranges on the manifest
+* https://github.com/IU-Libraries-Joint-Development/pumpkin/blob/master/app/services/range_builder.rb#L25
+* https://github.com/iiif-prezi/osullivan
+
 
 
