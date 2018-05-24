@@ -1,6 +1,6 @@
-This describes the view components involved to allow the user to drag and drop pages and sections around to represent structure and then save it to the work resource.The resulting logical order data is posted to the controller to `/concern/scanned_resources/:id/structure` and persisted as described [here](https://github.com/IU-Libraries-Joint-Development/pumpkin/wiki/How-Plum-persists-structure-of-member-pages).
+This describes the components involved to allow the user to drag and drop pages and sections around to represent structure and then save it to the work resource. The resulting data representing the structure is saved as described [here](https://github.com/IU-Libraries-Joint-Development/pumpkin/wiki/How-Plum-persists-structure-of-member-pages).
 
-The actual post to the controller with the resulting data happens [here](https://github.com/IU-Libraries-Joint-Development/pumpkin/blob/d0e720466e85ac0b89fd5497c51b089775ff326b/app/assets/javascripts/structure_manager.es6#L67).
+The actual post to the controller `/concern/scanned_resources/:id/structure` with the resulting data happens [here](https://github.com/IU-Libraries-Joint-Development/pumpkin/blob/d0e720466e85ac0b89fd5497c51b089775ff326b/app/assets/javascripts/structure_manager.es6#L67).
 
 Example of JSON data representing logical order that is posted:
 
